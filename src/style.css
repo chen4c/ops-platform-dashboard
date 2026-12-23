@@ -1,4 +1,5 @@
 :root {
+  font-size: clamp(16px, 0.95vw, 19px);
   font-family: Inter, 'SF Pro Display', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
   color: #1c2a3d;
   background: #f2f5f9;
@@ -16,6 +17,14 @@
   --divider: #edf1f6;
   --metric-track: #edf2f7;
   --el-color-primary: #168ba8;
+  --font-xs: 0.6875rem;
+  --font-sm: 0.75rem;
+  --font-md: 0.875rem;
+  --font-base: 1rem;
+  --font-lg: 1.0625rem;
+  --font-xl: 1.1875rem;
+  --font-metric: 1.875rem;
+  --font-metric-large: 2rem;
   color-scheme: light;
 }
 
@@ -116,7 +125,7 @@ input {
 
 .brand-name {
   color: var(--text-primary);
-  font-size: 15px;
+  font-size: var(--font-lg);
   font-weight: 750;
   letter-spacing: 1.4px;
   line-height: 1.15;
@@ -138,7 +147,7 @@ input {
 .brand-caption {
   margin-top: 4px;
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
   letter-spacing: 1.25px;
 }
 
@@ -150,7 +159,7 @@ input {
 .service-health {
   gap: 8px;
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: var(--font-md);
 }
 
 .pulse-dot,
@@ -196,20 +205,20 @@ input {
 .clock-time {
   color: var(--text-primary);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 15px;
+  font-size: var(--font-lg);
   font-variant-numeric: tabular-nums;
   letter-spacing: 1px;
 }
 
 .clock-date {
   color: var(--text-muted);
-  font-size: 10px;
+  font-size: var(--font-sm);
 }
 
 .theme-control {
   gap: 8px;
   color: var(--text-secondary);
-  font-size: 17px;
+  font-size: var(--font-xl);
 }
 
 .theme-control .el-switch {
@@ -235,7 +244,7 @@ input {
   align-items: center;
   gap: 9px;
   color: var(--accent);
-  font-size: 10px;
+  font-size: var(--font-sm);
   font-weight: 650;
   letter-spacing: 1.2px;
 }
@@ -249,7 +258,7 @@ input {
 h1 {
   margin: 9px 0 5px;
   color: var(--text-primary);
-  font-size: clamp(24px, 2.3vw, 32px);
+  font-size: clamp(1.5rem, 2.3vw, 2rem);
   font-weight: 650;
   letter-spacing: 1px;
 }
@@ -262,7 +271,7 @@ h1 span {
 .page-heading p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: var(--font-md);
 }
 
 .refresh-meta {
@@ -271,12 +280,12 @@ h1 span {
   gap: 9px;
   padding-bottom: 4px;
   color: var(--text-muted);
-  font-size: 11px;
+  font-size: var(--font-md);
 }
 
 .refresh-symbol {
   color: #39c6d6;
-  font-size: 16px;
+  font-size: var(--font-lg);
 }
 
 .meta-divider {
@@ -292,7 +301,7 @@ h1 span {
   border-radius: 4px;
   background: rgba(43, 194, 165, 0.08);
   color: #29ad91;
-  font-size: 10px;
+  font-size: var(--font-sm);
 }
 
 .metric-row {
@@ -350,7 +359,7 @@ h1 span {
 
 .metric-label {
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: var(--font-md);
   font-weight: 500;
 }
 
@@ -361,7 +370,7 @@ h1 span {
   place-items: center;
   border: 1px solid currentcolor;
   border-radius: 7px;
-  font-size: 14px;
+  font-size: var(--font-base);
   opacity: 0.8;
 }
 
@@ -389,7 +398,7 @@ h1 span {
   margin-top: 7px;
   color: var(--text-primary);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 29px;
+  font-size: var(--font-metric);
   font-variant-numeric: tabular-nums;
   font-weight: 650;
   line-height: 1;
@@ -399,7 +408,7 @@ h1 span {
   margin-left: 5px;
   color: var(--text-muted);
   font-family: inherit;
-  font-size: 11px;
+  font-size: var(--font-md);
   font-weight: 450;
 }
 
@@ -408,7 +417,7 @@ h1 span {
   align-items: center;
   gap: 6px;
   margin-top: 8px;
-  font-size: 10px;
+  font-size: var(--font-sm);
 }
 
 .metric-change {
@@ -516,7 +525,7 @@ h1 span {
 
 .panel-title {
   color: var(--text-primary);
-  font-size: 14px;
+  font-size: var(--font-base);
   font-weight: 620;
   letter-spacing: 0.2px;
 }
@@ -524,7 +533,7 @@ h1 span {
 .panel-subtitle {
   margin-top: 5px;
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
   letter-spacing: 0.9px;
 }
 
@@ -537,7 +546,7 @@ h1 span {
   display: flex;
   gap: 16px;
   color: var(--text-secondary);
-  font-size: 10px;
+  font-size: var(--font-sm);
 }
 
 .chart-legend span {
@@ -576,7 +585,7 @@ h1 span {
   border: 1px solid rgba(52, 192, 154, 0.2);
   border-radius: 4px;
   color: #2daf8c;
-  font-size: 10px;
+  font-size: var(--font-sm);
 }
 
 .service-health .pulse-dot {
@@ -625,7 +634,7 @@ h1 span {
 .service-name {
   overflow: hidden;
   color: var(--text-primary);
-  font-size: 11px;
+  font-size: var(--font-md);
   font-weight: 550;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -635,7 +644,7 @@ h1 span {
   margin-top: 3px;
   color: var(--text-muted);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 7px;
+  font-size: var(--font-xs);
   letter-spacing: 0.65px;
 }
 
@@ -646,7 +655,7 @@ h1 span {
   align-items: flex-end;
   gap: 3px;
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 9px;
+  font-size: var(--font-sm);
   font-variant-numeric: tabular-nums;
 }
 
@@ -656,13 +665,13 @@ h1 span {
 
 .service-latency {
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
 }
 
 .service-status {
   min-width: 43px;
   text-align: right;
-  font-size: 9px;
+  font-size: var(--font-sm);
 }
 
 .status-good {
@@ -690,19 +699,19 @@ h1 span {
 .summary-label {
   margin-bottom: 8px;
   color: var(--text-secondary);
-  font-size: 10px;
+  font-size: var(--font-sm);
 }
 
 .summary-label b {
   color: #35b68f;
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 11px;
+  font-size: var(--font-md);
 }
 
 .summary-foot {
   margin-top: 6px;
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
 }
 
 .lower-row {
@@ -717,12 +726,12 @@ h1 span {
 .server-count {
   color: var(--text-muted);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 10px;
+  font-size: var(--font-sm);
 }
 
 .count-online {
   color: #35b68f;
-  font-size: 13px;
+  font-size: var(--font-base);
   font-weight: 650;
 }
 
@@ -739,7 +748,7 @@ h1 span {
   --el-fill-color-blank: transparent;
   background: transparent;
   color: var(--text-primary);
-  font-size: 10px;
+  font-size: var(--font-sm);
 }
 
 .server-table::before,
@@ -751,7 +760,7 @@ h1 span {
   height: 36px;
   background: transparent;
   color: var(--text-muted);
-  font-size: 9px;
+  font-size: var(--font-sm);
   font-weight: 500;
 }
 
@@ -769,7 +778,7 @@ h1 span {
 .server-name {
   color: var(--text-primary);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 10px;
+  font-size: var(--font-sm);
   font-weight: 600;
   letter-spacing: 0.1px;
 }
@@ -778,7 +787,7 @@ h1 span {
   margin-top: 3px;
   color: var(--text-muted);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 8px;
+  font-size: var(--font-xs);
 }
 
 .table-metric {
@@ -787,7 +796,7 @@ h1 span {
   gap: 5px;
   color: var(--text-secondary);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 9px;
+  font-size: var(--font-sm);
 }
 
 .table-metric .el-progress {
@@ -797,12 +806,12 @@ h1 span {
 .server-table .el-tag {
   height: 21px;
   padding: 0 7px;
-  font-size: 9px;
+  font-size: var(--font-sm);
 }
 
 .capacity-icon {
   color: #30c4d4;
-  font-size: 17px;
+  font-size: var(--font-xl);
 }
 
 .capacity-panel .el-card__body {
@@ -816,20 +825,20 @@ h1 span {
 .capacity-value {
   color: var(--text-primary);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 32px;
+  font-size: var(--font-metric-large);
   font-weight: 650;
 }
 
 .capacity-unit {
   margin-left: 5px;
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: var(--font-md);
 }
 
 .capacity-of {
   margin-left: 5px;
   color: var(--text-muted);
-  font-size: 10px;
+  font-size: var(--font-sm);
 }
 
 .capacity-foot {
@@ -837,7 +846,7 @@ h1 span {
   justify-content: space-between;
   margin-top: 9px;
   color: var(--text-muted);
-  font-size: 9px;
+  font-size: var(--font-sm);
 }
 
 .capacity-foot > span {
@@ -884,13 +893,13 @@ h1 span {
 
 .distribution-heading {
   color: var(--text-secondary);
-  font-size: 9px;
+  font-size: var(--font-sm);
   font-weight: 550;
 }
 
 .distribution-heading span:last-child {
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
   font-weight: 400;
 }
 
@@ -902,13 +911,13 @@ h1 span {
 
 .storage-pool-meta {
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
 }
 
 .storage-pool-meta b {
   color: var(--text-primary);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 8px;
+  font-size: var(--font-xs);
   font-weight: 500;
 }
 
@@ -928,7 +937,7 @@ h1 span {
 .region-name {
   overflow: hidden;
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -936,7 +945,7 @@ h1 span {
 .region-count {
   color: var(--text-secondary);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 8px;
+  font-size: var(--font-xs);
   text-align: right;
 }
 
@@ -956,12 +965,12 @@ h1 span {
   border-radius: 5px;
   background: rgba(38, 182, 157, 0.055);
   color: #35af90;
-  font-size: 9px;
+  font-size: var(--font-sm);
 }
 
 .note-mark {
   margin-right: 6px;
-  font-size: 12px;
+  font-size: var(--font-md);
 }
 
 .host-ranking-panel,
@@ -972,7 +981,7 @@ h1 span {
 .ranking-unit {
   color: var(--text-muted);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 9px;
+  font-size: var(--font-sm);
 }
 
 .host-ranking-list {
@@ -991,7 +1000,7 @@ h1 span {
   width: 23px;
   color: var(--text-muted);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 10px;
+  font-size: var(--font-sm);
   font-weight: 600;
 }
 
@@ -1011,19 +1020,19 @@ h1 span {
   margin-bottom: 5px;
   color: var(--text-secondary);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 9px;
+  font-size: var(--font-sm);
 }
 
 .host-memory {
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
 }
 
 .host-cpu-value {
   width: 34px;
   color: var(--text-secondary);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 10px;
+  font-size: var(--font-sm);
   text-align: right;
 }
 
@@ -1036,7 +1045,7 @@ h1 span {
   padding-top: 11px;
   border-top: 1px solid var(--divider);
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
 }
 
 .alert-total {
@@ -1044,7 +1053,7 @@ h1 span {
   align-items: center;
   gap: 6px;
   color: #d8963e;
-  font-size: 9px;
+  font-size: var(--font-sm);
 }
 
 .alert-total-dot {
@@ -1070,14 +1079,14 @@ h1 span {
   height: 21px;
   padding: 0 8px;
   border: none;
-  font-size: 9px;
+  font-size: var(--font-sm);
 }
 
 .alert-id,
 .alert-time {
   color: var(--text-muted);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 8px;
+  font-size: var(--font-xs);
 }
 
 .alert-time {
@@ -1087,7 +1096,7 @@ h1 span {
 .alert-title {
   margin-top: 16px;
   color: var(--text-primary);
-  font-size: 13px;
+  font-size: var(--font-base);
   font-weight: 600;
 }
 
@@ -1095,7 +1104,7 @@ h1 span {
   min-height: 34px;
   margin: 8px 0 13px;
   color: var(--text-secondary);
-  font-size: 10px;
+  font-size: var(--font-sm);
   line-height: 1.65;
 }
 
@@ -1107,12 +1116,12 @@ h1 span {
   border-radius: 4px;
   background: rgba(130, 149, 174, 0.1);
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
 }
 
 .source-mark {
   color: #36bdca;
-  font-size: 12px;
+  font-size: var(--font-md);
 }
 
 .alert-controls {
@@ -1167,7 +1176,7 @@ h1 span {
   gap: 5px;
   margin-right: 4px;
   color: var(--text-muted);
-  font-size: 8px;
+  font-size: var(--font-xs);
 }
 
 .rotation-status i {
@@ -1188,7 +1197,7 @@ h1 span {
   background: transparent;
   color: var(--text-secondary);
   cursor: pointer;
-  font-size: 16px;
+  font-size: var(--font-lg);
   line-height: 1;
 }
 
@@ -1219,7 +1228,7 @@ h1 span {
   justify-content: space-between;
   padding: 16px 2px 0;
   color: var(--text-muted);
-  font-size: 9px;
+  font-size: var(--font-sm);
 }
 
 .dashboard-footer > span:first-child {
@@ -1236,7 +1245,7 @@ h1 span {
 .dashboard-footer b {
   color: var(--text-secondary);
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 8px;
+  font-size: var(--font-xs);
   letter-spacing: 0.8px;
 }
 
@@ -1301,7 +1310,7 @@ h1 span {
 
   .refresh-meta {
     margin-top: 12px;
-    font-size: 9px;
+    font-size: var(--font-sm);
   }
 
   .metric-row {
