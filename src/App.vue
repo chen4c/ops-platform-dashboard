@@ -1,10 +1,13 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { useDark } from '@vueuse/core'
-import MetricCard from '@/features/ops-dashboard/MetricCard.vue'
-import ResourceTrendChart from '@/features/ops-dashboard/ResourceTrendChart.vue'
-import ServerTable from '@/features/ops-dashboard/ServerTable.vue'
-import ServiceStatusList from '@/features/ops-dashboard/ServiceStatusList.vue'
+import AlertMonitor from '@/features/alert-monitor/AlertMonitor.vue'
+import HostRanking from '@/features/host-ranking/HostRanking.vue'
+import InfrastructureDistribution from '@/features/infrastructure-distribution/InfrastructureDistribution.vue'
+import KpiOverview from '@/features/kpi-overview/KpiOverview.vue'
+import ResourceTrendChart from '@/features/resource-trend/ResourceTrendChart.vue'
+import ServerTable from '@/features/server-inventory/ServerTable.vue'
+import ServiceStatusList from '@/features/service-health/ServiceStatusList.vue'
 
 const isDark = useDark({
   selector: 'html',
@@ -92,56 +95,7 @@ onBeforeUnmount(() => {
         </div>
       </section>
 
-      <el-row :gutter="16" class="metric-row">
-        <el-col :xs="12" :sm="12" :lg="6">
-          <MetricCard
-            label="服务可用率"
-            value="99.98"
-            unit="%"
-            change="+0.03%"
-            caption="较昨日"
-            symbol="↗"
-            tone="cyan"
-            :progress="99.98"
-          />
-        </el-col>
-        <el-col :xs="12" :sm="12" :lg="6">
-          <MetricCard
-            label="在线服务器"
-            value="128"
-            unit="/ 132"
-            change="4 台"
-            caption="需关注"
-            symbol="▤"
-            tone="blue"
-            :progress="96.97"
-          />
-        </el-col>
-        <el-col :xs="12" :sm="12" :lg="6">
-          <MetricCard
-            label="平均 CPU 使用率"
-            value="42.8"
-            unit="%"
-            change="-2.4%"
-            caption="较昨日"
-            symbol="⌁"
-            tone="violet"
-            :progress="42.8"
-          />
-        </el-col>
-        <el-col :xs="12" :sm="12" :lg="6">
-          <MetricCard
-            label="待处理告警"
-            value="06"
-            unit="项"
-            change="2 项"
-            caption="高优先级"
-            symbol="!"
-            tone="amber"
-            :progress="18"
-          />
-        </el-col>
-      </el-row>
+      <KpiOverview />
 
       <el-row :gutter="16" class="content-row">
         <el-col :xs="24" :lg="16">
@@ -171,58 +125,16 @@ onBeforeUnmount(() => {
           <ServerTable />
         </el-col>
         <el-col :xs="24" :lg="8">
-          <el-card class="panel-card capacity-panel" shadow="never">
-            <template #header>
-              <div class="panel-heading">
-                <div>
-                  <div class="panel-title">存储资源</div>
-                  <div class="panel-subtitle">STORAGE CAPACITY</div>
-                </div>
-                <span class="capacity-icon" aria-hidden="true">▤</span>
-              </div>
-            </template>
-            <div class="capacity-total">
-              <span class="capacity-value">68.4</span><span class="capacity-unit">TB</span>
-              <span class="capacity-of">/ 100 TB</span>
-            </div>
-            <el-progress :percentage="68.4" :show-text="false" :stroke-width="8" color="#24c8d8" />
-            <div class="capacity-foot">
-              <span><i class="capacity-dot used"></i>已使用 <b>68.4 TB</b></span>
-              <span><i class="capacity-dot free"></i>可用 <b>31.6 TB</b></span>
-            </div>
-            <div class="storage-breakdown">
-              <div>
-                <span>核心业务集群</span><b>82%</b
-                ><el-progress
-                  :percentage="82"
-                  :show-text="false"
-                  :stroke-width="4"
-                  color="#4b8cff"
-                />
-              </div>
-              <div>
-                <span>备份存储池</span><b>54%</b
-                ><el-progress
-                  :percentage="54"
-                  :show-text="false"
-                  :stroke-width="4"
-                  color="#8b78ff"
-                />
-              </div>
-              <div>
-                <span>归档存储池</span><b>36%</b
-                ><el-progress
-                  :percentage="36"
-                  :show-text="false"
-                  :stroke-width="4"
-                  color="#39c5a5"
-                />
-              </div>
-            </div>
-            <div class="capacity-note">
-              <span class="note-mark">↗</span>容量使用稳定，预计可支撑 142 天
-            </div>
-          </el-card>
+          <InfrastructureDistribution />
+        </el-col>
+      </el-row>
+
+      <el-row :gutter="16" class="content-row lower-row">
+        <el-col :xs="24" :lg="12">
+          <HostRanking />
+        </el-col>
+        <el-col :xs="24" :lg="12">
+          <AlertMonitor />
         </el-col>
       </el-row>
 

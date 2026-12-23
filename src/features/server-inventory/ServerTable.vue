@@ -1,51 +1,5 @@
 <script setup lang="ts">
-import { ref } from 'vue'
-
-type ServerStatus = '运行中' | '警告' | '离线'
-
-interface Server {
-  name: string
-  address: string
-  region: string
-  cpu: number
-  memory: number
-  status: ServerStatus
-}
-
-const servers = ref<Server[]>([
-  {
-    name: 'PROD-API-01',
-    address: '10.24.8.21',
-    region: '核心业务区',
-    cpu: 38,
-    memory: 62,
-    status: '运行中',
-  },
-  {
-    name: 'PROD-DB-02',
-    address: '10.24.8.36',
-    region: '数据服务区',
-    cpu: 72,
-    memory: 84,
-    status: '警告',
-  },
-  {
-    name: 'PROD-WEB-04',
-    address: '10.24.9.14',
-    region: '应用接入区',
-    cpu: 26,
-    memory: 48,
-    status: '运行中',
-  },
-  {
-    name: 'BACKUP-NODE-01',
-    address: '10.24.12.8',
-    region: '备份存储区',
-    cpu: 0,
-    memory: 0,
-    status: '离线',
-  },
-])
+import { servers, type Server, type ServerStatus } from './server-data'
 
 function statusType(status: ServerStatus): 'success' | 'warning' | 'danger' {
   if (status === '运行中') return 'success'
