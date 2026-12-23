@@ -11,6 +11,8 @@
 
 - This is a Vue 3 + TypeScript application built with Vite.
 - Element Plus is the current component library. Prefer its components when suitable before building custom equivalents.
+- Use Apache ECharts through `vue-echarts` for charts; register and load only the chart features the application needs.
+- Use VueUse's `useDark` as the shared source of truth for the application theme. The default should follow the system preference, while user-selected themes should persist.
 - Use `npm` for dependency and script operations. `package-lock.json` is the package-manager lockfile.
 - The `@` alias resolves to `src/`; it is configured in `vite.config.ts`.
 
@@ -48,6 +50,7 @@ npm run preview
 - Use clear information hierarchy, readable metric labels and units, and restrained visual emphasis suitable for government and tax operations contexts.
 - Keep layouts usable across large dashboard displays and smaller screens.
 - Implement theme preference so the system setting is the default, while allowing the user to switch themes.
+- Keep CSS, Element Plus, and ECharts synchronized with the same resolved theme state; derive chart option colors from that state and update charts when it changes.
 - Preserve accessible contrast and controls in both themes.
 
 ## TypeScript and validation
