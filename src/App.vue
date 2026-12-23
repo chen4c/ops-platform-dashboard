@@ -129,7 +129,7 @@ onBeforeUnmount(() => {
         </el-col>
       </el-row>
 
-      <el-row :gutter="16" class="content-row lower-row">
+      <el-row :gutter="16" class="content-row lower-row ranking-alert-row">
         <el-col :xs="24" :lg="12">
           <HostRanking />
         </el-col>

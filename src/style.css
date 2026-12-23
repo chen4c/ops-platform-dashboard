@@ -718,6 +718,10 @@ h1 span {
   margin-bottom: 2px;
 }
 
+.ranking-alert-row {
+  margin-top: 24px;
+}
+
 .server-panel,
 .capacity-panel {
   min-height: 304px;
