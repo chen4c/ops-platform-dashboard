@@ -5,7 +5,7 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [vue()],
-  base: '/ops-platform-dashboard/', // 结尾斜杠必须保留
+  base: '/ops-dashboard/', // 结尾斜杠必须保留
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
