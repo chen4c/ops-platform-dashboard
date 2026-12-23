@@ -34,6 +34,9 @@ npm run preview
 
 - The Vue application is mounted from `src/main.ts`; the root view is `src/App.vue`.
 - Keep reusable components under `src/components/` and organize future feature-specific code under `src/features/<feature-name>/` using kebab-case directory names.
+- Develop the UI compositionally from focused, reusable Vue components instead of building large monolithic views.
+- Follow the Single Responsibility Principle: each component should have one clear responsibility and keep its presentation and behavior cohesive.
+- Avoid letting source files grow excessively long; split code into focused components, composables, or utilities when doing so improves clarity and maintainability.
 - Use PascalCase for Vue component filenames and component symbols, camelCase for composables with the `use` prefix, and kebab-case for utilities and type-definition files.
 - Use Vue single-file components with `<script setup lang="ts">` for component code.
 - Keep feature-specific data, styles, and tests alongside their feature unless they are genuinely shared.
